@@ -1,0 +1,139 @@
+.home {
+  padding: 60px 40px;
+  background-color: #f9fff9;
+}
+
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.home-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.home-text h1 {
+  font-size: 2.4rem;
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.home-text p {
+  color: #444;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.green {
+  background-color: #4caf50;
+  color: white;
+}
+
+.btn.green:hover {
+  background-color: #388e3c;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #4caf50;
+  border: 2px solid #4caf50;
+}
+
+.btn.outline:hover {
+  background: #4caf50;
+  color: white;
+}
+
+.donation {
+  background: #f2fff2;
+  border-left: 5px solid #4caf50;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.donation h3 {
+  color: #2e7d32;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.home-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.card h4 {
+  color: #2e7d32;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .home-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-buttons {
+    justify-content: center;
+  }
+
+  .home-image img {
+    max-width: 350px;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

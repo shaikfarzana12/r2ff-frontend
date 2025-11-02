@@ -1,0 +1,42 @@
+.navbar {
+  background: var(--r2ff-green);
+  color: white;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.navbar .brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.brand .logo-circle {
+  width:44px;height:44px;border-radius:999px;background:white;color:var(--r2ff-green);display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+
+.brand .title {
+  font-size:18px;font-weight:700;
+}
+
+.nav-links {
+  display:flex;
+  gap:18px;
+  align-items:center;
+}
+
+.nav-links a {
+  color: white; text-decoration:none; font-weight:600; opacity:0.95;
+}
+
+.nav-links a:hover { color: #f0fdf4; text-decoration: underline; }
+
+@media (max-width: 780px){
+  .nav-links { display:none; }
+  .navbar { padding: 12px; }
+}

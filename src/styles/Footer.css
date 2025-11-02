@@ -1,0 +1,8 @@
+.footer {
+  background: var(--r2ff-brown);
+  color: white;
+  padding: 18px 14px;
+  text-align: center;
+  font-size: 14px;
+}
+.footer .small { opacity: 0.95; font-size:13px; }
